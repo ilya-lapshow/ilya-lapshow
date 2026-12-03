@@ -2,8 +2,8 @@
 
 После разговора с клиентом нужно вспомнить, что пообещала каждая сторона и когда пора вернуться к вопросу. Создаю агентов, которые находят эти договорённости в переписке.
 
-<a href="https://ilya-lapshow.github.io/boost-wrapped/"><img src="assets/boost-wrapped.png" width="49%" alt="Boost Wrapped · открыть интерактивное демо"></a>
-<a href="#chat-test"><img src="assets/mini-test.png" width="49%" alt="Мини-тест · разобрать переписку"></a>
+<a href="https://ilya-lapshow.github.io/boost-wrapped/"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/boost-wrapped.png 2x"><source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/boost-wrapped.png 3x"><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/boost-wrapped.png 4x"><img src="assets/boost-wrapped.png" alt="Boost Wrapped · открыть интерактивное демо"></picture></a>
+<a href="#chat-test"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mini-test.png 2x"><source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mini-test.png 3x"><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mini-test.png 4x"><img src="assets/mini-test.png" alt="Мини-тест · разобрать переписку"></picture></a>
 
 [Открыть демо](https://ilya-lapshow.github.io/boost-wrapped/) · [Пройти мини-тест](#chat-test) · [Скачать HTML](https://github.com/ilya-lapshow/boost-wrapped/raw/refs/heads/main/index.html)
 
