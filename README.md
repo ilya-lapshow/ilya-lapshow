@@ -1,8 +1,11 @@
-# Илья · AI-агенты для бизнеса
-
-[**▷ Открыть демо**](https://ilya-lapshow.github.io/boost-wrapped/)　·　[**⌕ Пройти мини-тест**](#chat-test)　·　[**↓ Скачать HTML**](https://github.com/ilya-lapshow/boost-wrapped/raw/refs/heads/main/index.html)
+![Илья Лапшов · AI-агенты для бизнеса](assets/profile-header.png)
 
 После разговора с клиентом нужно вспомнить, что пообещала каждая сторона и когда пора вернуться к вопросу. Создаю агентов, которые находят эти договорённости в переписке.
+
+<a href="https://ilya-lapshow.github.io/boost-wrapped/"><img src="assets/boost-wrapped.png" width="49%" alt="Boost Wrapped · открыть интерактивное демо"></a>
+<a href="#chat-test"><img src="assets/mini-test.png" width="49%" alt="Мини-тест · разобрать переписку"></a>
+
+[Открыть демо](https://ilya-lapshow.github.io/boost-wrapped/) · [Пройти мини-тест](#chat-test) · [Скачать HTML](https://github.com/ilya-lapshow/boost-wrapped/raw/refs/heads/main/index.html)
 
 <a name="chat-test"></a>
 
