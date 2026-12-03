@@ -6,6 +6,8 @@
 
 ## Boost Wrapped
 
+[![Первый экран Boost Wrapped. Илья собрал команду из четырёх AI-сотрудников за неделю.](assets/boost-wrapped-preview.png)](https://ilya-lapshow.github.io/boost-wrapped/)
+
 Итоги моей недели на интенсиве «Собери свою AI-команду» в одном интерактивном экране. Его можно посмотреть в браузере или скачать одним HTML-файлом.
 
 [Открыть демо](https://ilya-lapshow.github.io/boost-wrapped/) · [Посмотреть исходный код](https://github.com/ilya-lapshow/boost-wrapped)
