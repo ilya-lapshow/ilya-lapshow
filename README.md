@@ -1,6 +1,10 @@
 # Илья · AI-агенты для бизнеса
 
+[**▷ Открыть демо**](https://ilya-lapshow.github.io/boost-wrapped/)　·　[**⌕ Пройти мини-тест**](#chat-test)　·　[**↓ Скачать HTML**](https://github.com/ilya-lapshow/boost-wrapped/raw/refs/heads/main/index.html)
+
 После разговора с клиентом нужно вспомнить, что пообещала каждая сторона и когда пора вернуться к вопросу. Создаю агентов, которые находят эти договорённости в переписке.
+
+<a name="chat-test"></a>
 
 ### 🔎 Сможешь разобрать переписку как агент?
 
@@ -27,4 +31,4 @@
 
 Итоги моей недели на интенсиве «Собери свою AI-команду» в одном интерактивном экране. Его можно посмотреть в браузере или скачать одним HTML-файлом.
 
-[Открыть демо](https://ilya-lapshow.github.io/boost-wrapped/) · [Посмотреть исходный код](https://github.com/ilya-lapshow/boost-wrapped)
+[Посмотреть исходный код](https://github.com/ilya-lapshow/boost-wrapped)
