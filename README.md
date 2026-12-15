@@ -1,8 +1,41 @@
-![Илья Лапшов · AI-агенты для бизнеса](assets/profile-header.png)
+![Илья Лапшов · AutoStudio.io · AI-агенты и продукты для бизнеса](assets/profile-header.png)
 
-<a href="https://mcp.avtostudio.io/access/v2/start?kind=product"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-product.png 2x"><source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-product.png 3x"><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-product.png 4x"><img src="assets/mcp-product.png" alt="Создай мне продукт · подключение через MCP"></picture></a>
-<a href="https://mcp.avtostudio.io/access/v2/start?kind=agent"><picture><source media="(min-width: 1280px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-agent.png 2x"><source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-agent.png 3x"><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/ilya-lapshow/ilya-lapshow/main/assets/mcp-agent.png 4x"><img src="assets/mcp-agent.png" alt="Создай мне агента · подключение через MCP"></picture></a>
+# Как передать работу ИИ и сохранить контроль
 
-Соберите первую версию продукта и проверьте её на клиентах. Или передайте повторяющуюся работу агенту, который учтёт ваши правила и поможет команде экономить время. Карточка откроет вход через GitHub и выбор MCP-клиента.
+Я Илья Лапшов. В **AutoStudio.io** создаю AI-агентов и инструменты для команд, которые растут быстрее, чем успевают передавать опыт новым сотрудникам.
 
-[Репозиторий «Создай мне продукт»](https://github.com/ilya-lapshow/create-product-mcp) · [Репозиторий «Создай мне агента»](https://github.com/ilya-lapshow/create-agent-mcp)
+Возьмём обычную заявку. Клиенту нужно шесть комплектов. В системе девять, но пять уже зарезервированы. До ответа покупателю нужно выяснить, где взять ещё два. С этого маленького решения начинается проектирование целого отдела.
+
+![Путь от заявки до оплаты через поддержку, экономиста, менеджера и бухгалтера](assets/flow.png)
+
+## Внутри студии
+
+**45 ролей в семи отделах**　·　**Два конструктора** для разработки агентов и продуктов
+
+| Направление | Какую задачу разбираем |
+| :--- | :--- |
+| Дирекция | Как распределить 40 часов команды, если подразделения уже запланировали 48 |
+| Продажи и сервис | Кому перезвонить первым, когда у менеджера остался час |
+| Финансы | Как заметить нехватку денег к полудню при положительном остатке вечером |
+| Маркетинг и продукт | Как отличить результат кампании от обычных повторных продаж |
+| Персонал | Как сравнить рабочие пробы по одинаковым признакам |
+| Внутренние системы | Когда остановить выпуск, пока изменение затронуло только 5% клиентов |
+| Учёт и интеграции | Как провести счёт один раз, даже если сообщение пришло трижды |
+
+## Записная книжка разработчика
+
+### [01　Почему девять на складе превращаются в четыре](https://github.com/ilya-lapshow/ilya-lapshow/blob/main/notes/stock.md)
+
+Разбираю ошибку в обещании клиенту и четыре проверки для агента поддержки.
+
+### [02　Филиал готов. Кто это проверил?](https://github.com/ilya-lapshow/ilya-lapshow/blob/main/notes/branch.md)
+
+Показываю, как один переход между этапами помогает спроектировать первую версию продукта.
+
+### [03　Куда исчезли три часа экономии](https://github.com/ilya-lapshow/ilya-lapshow/blob/main/notes/pilot.md)
+
+Считаю эффект автоматизации с учётом возвратов, проверки и сопровождения.
+
+---
+
+**AutoStudio.io**　/　Практика разработки　/　[Telegram · Ноль магИИ](https://t.me/nolmagii)
